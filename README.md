@@ -91,7 +91,7 @@
 ### 💡 Career Highlights
 - 🚀 Led end-to-end quality engineering strategy across UI and API test layers at **7-Eleven GSC**
 - 📈 Improved regression coverage by **60%** through automation at **NTT-DATA Business Solutions**
-- 📱 Automated **200+ test scenarios** for iOS & Android across real devices, simulators, and emulators
+- 📱 Automated **2000+ test scenarios** for iOS & Android across real devices, simulators, and emulators
 - 🏥 Built BDD automation frameworks for a **healthcare-regulated** digital medicine platform
 - 👥 Mentored multiple teams on Playwright + TypeScript automation and BDD best practices
 
