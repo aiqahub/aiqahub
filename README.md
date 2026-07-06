@@ -4,8 +4,6 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=800&lines=Lead+Automation+Engineer;Selenium+%7C+Playwright+%7C+Appium+%7C+RPA;Java+%7C+Python+%7C+TypeScript;BDD+%2F+TDD+Frameworks;Certified+Kubernetes+Administrator+(CKA);AI-Powered+Testing+%7C+RAG+%7C+LangChain+%7C+MCP" alt="Typing SVG" />
 
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=00D9FF" alt="Profile Views" />
-
 </div>
 
 ---
